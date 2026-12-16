@@ -1,0 +1,169 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.dashboard-container {
+    min-height: 100vh;
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard-header {
+    background: #243b55;
+    color: white;
+    padding: 22px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.dashboard-header h1 {
+    font-size: 23px;
+    margin: 0 0 8px;
+}
+
+.dashboard-header p {
+    margin: 0;
+    color: #dce6f1;
+}
+
+.logout-button {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.dashboard-content {
+    padding: 35px 40px;
+}
+
+.candidate-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.candidate-heading h2 {
+    color: #243b55;
+    margin-bottom: 5px;
+}
+
+.candidate-heading p {
+    color: #666;
+}
+
+.add-button {
+    background: #243b55;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.candidate-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.candidate-card {
+    background: white;
+    padding: 22px;
+    border-radius: 9px;
+    box-shadow: 0 2px 9px rgba(0, 0, 0, 0.08);
+}
+
+.candidate-card h3 {
+    color: #243b55;
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.candidate-card p {
+    color: #444;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.status {
+    font-weight: bold;
+}
+
+.status.applied {
+    color: #d68910;
+}
+
+.status.shortlisted {
+    color: #219653;
+}
+
+.status.rejected {
+    color: #e74c3c;
+}
+
+.status-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.shortlist-button,
+.reject-button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.shortlist-button {
+    background: #219653;
+}
+
+.reject-button {
+    background: #e74c3c;
+}
+
+.message {
+    text-align: center;
+    color: #666;
+    padding: 30px;
+}
+
+.error-message {
+    color: #e74c3c;
+    text-align: center;
+}
+
+button:hover {
+    opacity: 0.88;
+}
+
+@media (max-width: 600px) {
+    .dashboard-header {
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .dashboard-header h1 {
+        font-size: 19px;
+    }
+
+    .dashboard-content {
+        padding: 20px;
+    }
+
+    .candidate-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
